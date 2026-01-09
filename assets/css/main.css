@@ -166,7 +166,7 @@
 }
 .details h2 {
   text-transform: capitalize;
-  font-size: 50px;
+  font-size: 52px;
   margin-top: 20px;
 }
 .para{
@@ -185,6 +185,30 @@
 .end{
     margin: 30px;
     width: 80%;
-    height: 500px;
-    background-color: ;
+    height: 350px;
+    background-color: rgb(247, 246, 242);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.end h2{
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.end p{
+    margin: 10px;
+    padding: 20px;
+     color: rgb(111, 116, 122);
+     text-align: center;
+
+}
+
+.dot{
+    width: 5px;
+    height: 0px;
+    background-color:  rgb(111, 116, 122);
+    border-radius: 50%
+;
 }
