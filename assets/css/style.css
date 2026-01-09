@@ -12,5 +12,6 @@ body {
   width: 1600px;
   display: flex;
   justify-self: center;
+  align-items: center;
   flex-direction: column;
 }
